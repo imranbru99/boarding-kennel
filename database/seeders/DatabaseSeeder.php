@@ -249,5 +249,7 @@ Staff: floor notes and check-in updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
